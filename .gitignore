@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Databases and local data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Next.js
+.next/
+out/
+dist/
+
+# OS and backup files
+.DS_Store
+*.zip
+
+# Workspace
+*.tsbuildinfo
